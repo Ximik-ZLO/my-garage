@@ -1,2 +1,0 @@
-'use strict';
-(()=>{const boot=document.getElementById('boot'),msg=document.getElementById('boot-text'),retry=document.getElementById('boot-retry');const fail=()=>{if(boot.hidden)return;msg.textContent='Не удалось открыть гараж. Проверь подключение.';retry.hidden=false};window.addEventListener('error',e=>{if(e.target instanceof HTMLScriptElement||e.error)fail()},true);window.addEventListener('unhandledrejection',fail);setTimeout(fail,25000)})();
